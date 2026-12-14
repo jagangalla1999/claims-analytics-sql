@@ -1,0 +1,5 @@
+denial_reason,claims,pct_of_denials
+Not eligible on DOS,2414,25.3
+Invalid diagnosis code,2392,25.1
+Duplicate claim,2386,25.0
+Missing prior auth,2353,24.7

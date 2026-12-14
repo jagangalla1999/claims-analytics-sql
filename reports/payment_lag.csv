@@ -1,0 +1,7 @@
+service_category,avg_lag_days,p90_lag_days,pct_paid_within_30d
+Office Visit,38.4,90.0,56.8
+Inpatient,38.2,90.0,57.1
+Behavioral Health,38.1,90.0,57.3
+Pharmacy,38.1,90.0,57.4
+Lab,38.1,90.0,57.7
+Emergency Room,37.8,90.0,57.6
